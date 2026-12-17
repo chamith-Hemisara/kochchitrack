@@ -1,0 +1,26 @@
+{
+  "id": "./",
+  "name": "KochchiTrack — Farm Accounts",
+  "short_name": "KochchiTrack",
+  "description": "Scotch Bonnet Harvest & Accounts Ledger",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f331d",
+  "theme_color": "#10361f",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
